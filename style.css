@@ -1,0 +1,137 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #280ace;
+}
+
+.profile-pic {
+  width: 150px;        /* Set the size */
+  height: 150px;
+  border-radius: 50%;  /* Makes it circular */
+  object-fit: cover;   /* Ensures the image doesn't stretch */
+  border: 3px solid white; /* Optional border */
+}
+
+.home-container {
+  display: flex;               /* Enables flexbox */
+  align-items: center;         /* Vertically center image and text */
+  justify-content: flex-start; /* Align items from left */
+  gap: 30px;                   /* Space between image and text */
+}
+
+.home-text {
+  flex: 1;                     /* Allows text to take remaining space */
+}
+
+/* Navigation styles */
+nav {
+  background-color: #85c9e6;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  /* Flexbox to center items */
+  display: flex;
+  justify-content: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;  /* Space between links */
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #00aaff;
+}
+
+/* Section styles */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  margin-top: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  color: #333;
+}
+
+/* Footer styles */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #333;
+  color: white;
+  margin-top: 40px;
+}
+/* Media Queries for responsiveness */
+@media (max-width: 768px) {
+  /* Navigation links */
+  nav {
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+
+  nav a {
+    margin: 5px 10px;
+    font-size: 14px;
+  }
+
+  /* Home section layout */
+  .home-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home-text {
+    max-width: 100%;
+    padding: 10px;
+  }
+
+  .profile-pic {
+    width: 120px;
+    height: 120px;
+  }
+
+  /* Section padding */
+  section {
+    padding: 40px 15px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  nav a {
+    font-size: 12px;
+    margin: 3px 6px;
+  }
+
+  .profile-pic {
+    width: 100px;
+    height: 100px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  section {
+    padding: 30px 10px;
+  }
+}
